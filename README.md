@@ -47,4 +47,6 @@ An individual GitHub capstone repository for the **Inflation and Budget Intellig
 - **Prompt Engineering Log (Group):** Sample PDF uploaded (pending final log replacement)
 - **Capstone Project Report (Individual):** `./Inflation Insights Urban-Rural Dynamics & Consumer Price Trends - Final.docx`
 ---
-*Individual repository, documentation, and capstone report prepared by Ishita ([GitHub: ishita028-ux](https://github.com/ishita028-ux)). Group deliverables reflect collaborative work.*
+**Ishita** ([GitHub: ishita028-ux](https://github.com/ishita028-ux))  
+MBA Finance Student, Chitkara University  
+*Individual repository, documentation, and capstone report; group deliverables reflect collaborative work.*
